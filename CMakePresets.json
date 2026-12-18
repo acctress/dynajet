@@ -8,7 +8,9 @@
     },
     {
       "name": "clang",
-      "inherits": ["base"],
+      "inherits": [
+        "base"
+      ],
       "cacheVariables": {
         "CMAKE_CXX_COMPILER": "clang++"
       },
@@ -20,6 +22,16 @@
       "name": "clang-debug",
       "configurePreset": "clang",
       "configuration": "Debug"
+    },
+    {
+      "name": "clang-release",
+      "configurePreset": "clang",
+      "configuration": "Release"
+    },
+    {
+      "name": "clang-relwithdebinfo",
+      "configurePreset": "clang",
+      "configuration": "RelWithDebInfo"
     }
   ]
 }

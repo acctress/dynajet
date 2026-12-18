@@ -1,2 +1,4 @@
 /bin
+/.idea
+/out
 compile_commands.json
